@@ -3,7 +3,9 @@
   ```json
   [
     "module-resolver", {
-      "~": ["./app"]
+      "alias": {
+        "root": "./app"
+      }
     }
   ]
    ```
