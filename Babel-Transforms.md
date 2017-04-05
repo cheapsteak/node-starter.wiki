@@ -14,4 +14,5 @@
   ```js
   export * as ns from 'mod';
   export v from 'mod';
+  export default from "./App.js"
   ```
